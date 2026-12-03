@@ -7,7 +7,7 @@ export function EventList({ events }) {
             {
                 events.map((event) => (
                     <li key={event.id}>
-                        <Link to="/gdzies">
+                        <Link to={`/event/${event.id}`} state={{ event }}>
                             <strong>{event.title}</strong>
                             <span>{event.description}</span>
                             <span>{"Organizator: " + event.organizer}</span>

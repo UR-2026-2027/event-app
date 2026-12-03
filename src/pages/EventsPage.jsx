@@ -1,10 +1,10 @@
 import { EventList } from "../components/EventList";
 
-export function EventsPage({ events }) {
+export function EventsPage({ events, error }) {
     return (
         <>
             <h1>Wydarzenia</h1>
-            <EventList events={events} />
+            {error ? <p role="alert">{error}</p> : <EventList events={events} />}
         </>
     )
 }
