@@ -7,6 +7,7 @@ import { EventPage } from './pages/EventPage';
 import { OrganizerPage } from './pages/OrganizerPage';
 import { getAllEvents } from './api.js';
 import { useEffect, useState } from 'react';
+import { LoginPage } from './pages/LoginPage.jsx';
 
 function App() {
 
@@ -32,6 +33,7 @@ function App() {
           <NavLink to="/" end>Start</NavLink>
           <NavLink to="/events">Wydarzenia</NavLink>
           <NavLink to="/organizers">Organizatorzy</NavLink>
+          <NavLink to="/login">Zaloguj</NavLink>
         </nav>
       </header>
       <main>
@@ -41,6 +43,7 @@ function App() {
           <Route path="/organizers" element={ <OrganizersPage/> } />
           <Route path="/event/:id" element={ <EventPage/> } />
           <Route path="/organizer/:id" element={ <OrganizerPage/> } />
+          <Route path="/login" element={ <LoginPage/> } />
         </Routes>
       </main>
       <footer>
